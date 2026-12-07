@@ -1,3 +1,0 @@
-${grenade_gfx}
-${grenade_gfx}
-END OF REQ LIST

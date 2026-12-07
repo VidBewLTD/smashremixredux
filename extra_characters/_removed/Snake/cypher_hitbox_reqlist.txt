@@ -1,3 +1,0 @@
-${cypher_gfx}
-${cypher_gfx}
-END OF REQ LIST
