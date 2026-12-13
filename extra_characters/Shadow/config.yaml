@@ -8,20 +8,12 @@ definitions:
   series_logo_css: SONIC
   series_logo_model: SONIC
   select_pose: 4
-  break_the_targets: SONIC
-  board_the_platforms: SONIC
-  variant_type: NA
 
 shield_pose: "0x013A"
 
 name: "Shadow"
 
 num_costumes: 5
-
-# charge_smash_frames:
-#   up: 3
-#   forward: 3
-#   down: 2
 
 results:
   name: "Shadow"
@@ -87,4 +79,3 @@ attributes:
   attack_sfx_2: "100C"
   attack_sfx_3: "100D"
   heavy_lift_fgm: "100B"
-

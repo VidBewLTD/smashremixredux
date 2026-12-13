@@ -48,12 +48,8 @@ data_screen:
   name_x: 20
   name_y: 50
 
-  use_existing_special_actions: 0
-  use_existing_jab_actions: 1
-  jab_char: MARIO
-
 12cb:
-  moveset: "defeated_moveset_sonic"
+  moveset: "defeated_moveset_mario"
 
 files: [
   "0x0",
