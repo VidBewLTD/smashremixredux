@@ -109,7 +109,7 @@ scope SHADOW {
     Character.edit_action_parameters(SHADOW, Action.Run,             File.SHADOW_ANIM_RUN,             -1,                        -1)
     Character.edit_action_parameters(SHADOW, Action.RunBrake,        File.SHADOW_ANIM_RUN_BRAKE,       RUNSTOP,                    -1)
     Character.edit_action_parameters(SHADOW, Action.TurnRun,         File.SHADOW_ANIM_RUN_TURN,        TURNRUN,                    -1)
-    Character.edit_action_parameters(SHADOW, Action.Taunt,                 -1,                                     TAUNT,                              -1)
+    Character.edit_action_parameters(SHADOW, Action.Taunt,                 File.SHADOW_ANIM_TAUNT,                                     TAUNT,                              -1)
     Character.edit_action_parameters(SHADOW, Action.JumpF,                 File.SONIC_JUMP_F,          JUMP,                       -1)
     Character.edit_action_parameters(SHADOW, Action.JumpB,                 File.SONIC_JUMP_B,          JUMP,                       -1)
     Character.edit_action_parameters(SHADOW, Action.JumpAerialF,           File.SONIC_JUMP_AF,                                     JUMP_AIR,                           -1)
@@ -193,9 +193,9 @@ scope SHADOW {
     // Character.edit_menu_action_parameters(SHADOW, 0xE,         File.SHADOW_ANIM_1P_CPU_POSE,      CPU_POSE,               -1)
 
     // Set crowd chant FGM.
-    // Character.table_patch_start(crowd_chant_fgm, Character.id.SHADOW, 0x2)
-    // dh FGM.CHANT
-    // OS.patch_end()
+    Character.table_patch_start(crowd_chant_fgm, Character.id.SHADOW, 0x2)
+    dh FGM.CHANT
+    OS.patch_end()
 
     // Set action strings
     Character.table_patch_start(action_string, Character.id.SHADOW, 0x4)

@@ -67,6 +67,9 @@ sounds_special:
   "1006":
     fgm_type: SLEEP
     length: "0x120"
+  "100A":
+    fgm_type: CHANT
+    length: 303
 
 announcer_fgm: "FFE6"
 
