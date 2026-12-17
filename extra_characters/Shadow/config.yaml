@@ -50,7 +50,7 @@ sounds:
   "1006": "SLEEP"
   "1008": "VICTORY1"
   "1009": "VICTORY2"
-  #"100A": "CHANT"
+  "100A": "CHANT"
   "100B": "GRUNT1"
   "100C": "GRUNT2"
   "100D": "GRUNT3"
