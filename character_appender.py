@@ -358,7 +358,7 @@ class CharacterAppender:
         # Update internal name
         lineinfile.add_line_to_file(
             filepath="main.asm",
-            line='db "REMIX EXTRA"',
+            line='db "SMASH REMIX REDUX"',
             regexp=r'db\s+"SMASH REMIX"'
         )
 

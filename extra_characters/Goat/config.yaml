@@ -11,7 +11,7 @@ definitions:
 
 name: "The Goat"
 
-num_costumes: 5
+num_costumes: 12
 
 dpad_original: "Lamb"
 
@@ -52,7 +52,7 @@ sounds:
   "0584": JUMP
   "0585": KO
   "0586": STAR_KO
-  "0587": BAAA
+  "15D3": SCREAM
   "0588": ATTACK
   "058A": CLIFFGRAB
   "1004": "SHIELD_BREAK"

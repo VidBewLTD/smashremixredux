@@ -12,10 +12,10 @@ scope Rayman {
     insert SLEEP_, "moveset/SLEEP.bin"; Moveset.GO_TO(SLEEP_) // loops
 
     // Locomotion / grounded
-    Character.edit_action_parameters(RAYMAN, Action.Idle,                  File.GOEMON_IDLE,                   -1,                         -1)
-    Character.edit_action_parameters(RAYMAN, Action.Entry,                 File.GOEMON_IDLE,                   -1,                         -1)
-    Character.edit_action_parameters(RAYMAN, Action.ReviveWait,            File.GOEMON_IDLE,                   -1,                         -1)
-    Character.edit_action_parameters(RAYMAN, 0x06,                         File.GOEMON_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(RAYMAN, Action.Idle,                  File.WARIO_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(RAYMAN, Action.Entry,                 File.WARIO_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(RAYMAN, Action.ReviveWait,            File.WARIO_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(RAYMAN, 0x06,                         File.WARIO_IDLE,                   -1,                         -1)
     Character.edit_action_parameters(RAYMAN, Action.Walk1,                 File.RAYMAN_ANIM_WALK1,                  -1,                         -1)
     Character.edit_action_parameters(RAYMAN, Action.Walk2,                 File.RAYMAN_ANIM_WALK2,                  -1,                         -1)
     Character.edit_action_parameters(RAYMAN, Action.Walk3,                 File.RAYMAN_ANIM_WALK3,                  -1,                         -1)
@@ -65,13 +65,13 @@ scope Rayman {
     Character.edit_action_parameters(RAYMAN,    Action.ShieldBreakFall,     -1,                         SPARKLE,               -1)
     Character.edit_action_parameters(RAYMAN,    Action.Stun,            File.GOEMON_STUN,           STUN_,                       -1)
     Character.edit_action_parameters(RAYMAN,    Action.Sleep,           File.GOEMON_STUN,           SLEEP_,                     -1)
-    Character.edit_action_parameters(RAYMAN,    Action.Taunt,           File.GOEMON_TAUNT,          Goemon.TAUNT,                      -1)
+    Character.edit_action_parameters(RAYMAN,    Action.Taunt,           File.WARIO_TAUNT,          TAUNT,                      -1)
 
     Character.edit_menu_action_parameters(RAYMAN, 0x1,            File.RAYMAN_ANIM_VICTORY1,        noherewego,                         -1)
     Character.edit_menu_action_parameters(RAYMAN, 0x2,            File.RAYMAN_ANIM_VICTORY2,        noherewego,                         -1)
     Character.edit_menu_action_parameters(RAYMAN, 0x3,            File.RAYMAN_ANIM_CSS,             noherewego,                         -1)
     Character.edit_menu_action_parameters(RAYMAN, 0x4,            File.RAYMAN_ANIM_CSS,             -1,                         -1)
-    Character.edit_menu_action_parameters(RAYMAN, 0x5,            File.RAYMAN_ANIM_CLAP,            -1,                         -1)
+    Character.edit_menu_action_parameters(RAYMAN, 0x5,            File.WARIO_CLAP,            -1,                         -1)
     Character.edit_menu_action_parameters(RAYMAN, 0x9,            File.RAYMAN_ANIM_PUPPET_FALL,     -1,                         -1)
     Character.edit_menu_action_parameters(RAYMAN, 0xA,            File.RAYMAN_ANIM_PUPPET_REVIVE,   -1,                         -1)
     Character.edit_menu_action_parameters(RAYMAN, 0xD,            File.RAYMAN_ANIM_1P_POSE,         -1,                         -1)

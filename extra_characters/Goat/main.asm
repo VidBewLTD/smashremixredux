@@ -65,7 +65,7 @@ scope Goat {
     Character.edit_action_parameters(GOAT,    Action.ShieldBreakFall,     -1,                         SPARKLE,               -1)
     Character.edit_action_parameters(GOAT,    Action.Stun,            File.GOEMON_STUN,           STUN_,                       -1)
     Character.edit_action_parameters(GOAT,    Action.Sleep,           File.GOEMON_STUN,           SLEEP_,                     -1)
-    Character.edit_action_parameters(GOAT,    Action.Taunt,           File.GOEMON_TAUNT,          Goemon.TAUNT,                      -1)
+    Character.edit_action_parameters(GOAT,    Action.Taunt,           File.GOEMON_TAUNT,          TAUNT,                      -1)
 
     Character.edit_menu_action_parameters(GOAT, 0x1,            File.GOAT_ANIM_VICTORY1,        noherewego,                         -1)
     Character.edit_menu_action_parameters(GOAT, 0x2,            File.GOAT_ANIM_VICTORY2,        noherewego,                         -1)

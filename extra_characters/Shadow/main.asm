@@ -145,10 +145,10 @@ scope SHADOW {
 
     Character.edit_action_parameters(SHADOW,    Action.FallSpecial,       File.WOLF_FALLSPECIAL,    -1,                       -1)
 
-    Character.edit_action_parameters(SHADOW,  0xE3,                       File.WOLF_USP_1,            USP_1,               			0x00000000)
-	Character.edit_action_parameters(SHADOW,  0xE8,                       File.WOLF_USP_2,            USP_2,               			0x00000000)
-    Character.edit_action_parameters(SHADOW,  0xE4,                       File.WOLF_USP_1,            USP_1,               			0x00000000)
-	Character.edit_action_parameters(SHADOW,  0xE6,                       File.WOLF_USP_2,            USP_2,               			0x00000000)
+    Character.edit_action_parameters(SHADOW,  0xE3,                       File.SSONIC_USPG_BEGIN,            USP_BEGIN,               			0x00000000)
+	Character.edit_action_parameters(SHADOW,  0xE8,                       File.SSONIC_USPG_END,            USP_END,               			0x00000000)
+    Character.edit_action_parameters(SHADOW,  0xE4,                       File.SSONIC_USPG_BEGIN,            USP_BEGIN,               			0x00000000)
+	Character.edit_action_parameters(SHADOW,  0xE6,                       File.SSONIC_USPG_END,            USP_END_A,               			0x00000000)
 
     Character.edit_action_parameters(SHADOW, Action.ShieldBreak,           -1,                                     SHIELD_BREAK_,                      -1)
     Character.edit_action_parameters(SHADOW, Action.ShieldBreakFall,       -1,                                     SPARKLE_,                           -1)

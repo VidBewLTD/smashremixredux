@@ -57,6 +57,7 @@ ${CHARACTER}
 ${CHARACTER}
 ${CHARACTER}
 ${CHARACTER}
+${CHARACTER}
 013A Fox Shield Pose
 013A Fox Shield Pose
 013A Fox Shield Pose

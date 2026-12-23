@@ -19,7 +19,7 @@ from smashremix_extra.constants import resource_path
 SS = 8  # supersampling factor
 
 DEFAULT_1P_FONT = "appender/templates/DFGothic EB.ttf"
-DEFAULT_CSS_FONT = "appender/templates/FOT-Rodin Pro UB.otf"
+DEFAULT_CSS_FONT = "appender/extra_resources/font_big.ttf"
 
 
 def _glyph(font, ch, bold=0.0):

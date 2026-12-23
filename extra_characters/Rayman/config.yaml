@@ -50,7 +50,7 @@ sounds:
   "0584": JUMP
   "0585": KO
   "0586": STAR_KO
-  "0587": BAAA
+  "15D3": TAUNT
   "0588": ATTACK3
   "058A": CLIFFGRAB
   "1004": "SHIELD_BREAK"
