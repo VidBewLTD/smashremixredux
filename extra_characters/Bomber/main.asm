@@ -12,13 +12,13 @@ scope Bomberman {
     insert SLEEP_, "moveset/SLEEP.bin"; Moveset.GO_TO(SLEEP_) // loops
 
     // Locomotion / grounded
-    Character.edit_action_parameters(BOMBER, Action.Idle,                  File.GOEMON_IDLE,                   -1,                         -1)
-    Character.edit_action_parameters(BOMBER, Action.Entry,                 File.GOEMON_IDLE,                   -1,                         -1)
-    Character.edit_action_parameters(BOMBER, Action.ReviveWait,            File.GOEMON_IDLE,                   -1,                         -1)
-    Character.edit_action_parameters(BOMBER, 0x06,                         File.GOEMON_IDLE,                   -1,                         -1)
-    Character.edit_action_parameters(BOMBER, Action.Walk1,                 File.BOMBER_ANIM_WALK1,                  -1,                         -1)
-    Character.edit_action_parameters(BOMBER, Action.Walk2,                 File.BOMBER_ANIM_WALK2,                  -1,                         -1)
-    Character.edit_action_parameters(BOMBER, Action.Walk3,                 File.BOMBER_ANIM_WALK3,                  -1,                         -1)
+    Character.edit_action_parameters(BOMBER, Action.Idle,                  File.BOMBER_ANIM_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(BOMBER, Action.Entry,                 File.BOMBER_ANIM_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(BOMBER, Action.ReviveWait,            File.BOMBER_ANIM_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(BOMBER, 0x06,                         File.BOMBER_ANIM_IDLE,                   -1,                         -1)
+    Character.edit_action_parameters(BOMBER, Action.Walk1,                 File.BOMBER_ANIM_COMPAT_014,                  -1,                         -1)
+    Character.edit_action_parameters(BOMBER, Action.Walk2,                 File.BOMBER_ANIM_COMPAT_015,                  -1,                         -1)
+    Character.edit_action_parameters(BOMBER, Action.Walk3,                 File.BOMBER_ANIM_COMPAT_016,                  -1,                         -1)
     Character.edit_action_parameters(BOMBER, 0x0E,                         File.BOMBER_ANIM_WALK_END,               -1,                         -1)
     Character.edit_action_parameters(BOMBER, Action.Dash,                  File.BOMBER_ANIM_DASH,                   -1,                         -1)
     Character.edit_action_parameters(BOMBER, Action.Run,                   File.BOMBER_ANIM_RUN,                    -1,                         -1)
@@ -65,9 +65,9 @@ scope Bomberman {
     Character.edit_action_parameters(BOMBER,    Action.ShieldBreakFall,     -1,                         SPARKLE,               -1)
     Character.edit_action_parameters(BOMBER,    Action.Stun,            File.GOEMON_STUN,           STUN_,                       -1)
     Character.edit_action_parameters(BOMBER,    Action.Sleep,           File.GOEMON_STUN,           SLEEP_,                     -1)
-    Character.edit_action_parameters(BOMBER,    Action.Taunt,           File.GOEMON_TAUNT,          TAUNT,                      -1)
+    Character.edit_action_parameters(BOMBER,    Action.Taunt,           File.BOMBER_ANIM_VICTORY,          noherewego,                      -1)
 
-    Character.edit_menu_action_parameters(BOMBER, 0x1,            File.BOMBER_ANIM_VICTORY1,        noherewego,                         -1)
+    Character.edit_menu_action_parameters(BOMBER, 0x1,            File.BOMBER_ANIM_TAUNT,        noherewego,                         -1)
     Character.edit_menu_action_parameters(BOMBER, 0x2,            File.BOMBER_ANIM_VICTORY2,        noherewego,                         -1)
     Character.edit_menu_action_parameters(BOMBER, 0x3,            File.BOMBER_ANIM_CSS,             noherewego,                         -1)
     Character.edit_menu_action_parameters(BOMBER, 0x4,            File.BOMBER_ANIM_CSS,             -1,                         -1)

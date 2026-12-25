@@ -37,6 +37,7 @@ ${CHARACTER}
 ${CHARACTER}
 ${CHARACTER}
 ${CHARACTER}
+${CHARACTER}
 012A Mario Shield Pose
 012A Mario Shield Pose
 012A Mario Shield Pose
